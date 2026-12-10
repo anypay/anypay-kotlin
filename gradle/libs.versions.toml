@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-ktlint-gradle = "14.2.0"
+ktlint-gradle = "15.0.0"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
